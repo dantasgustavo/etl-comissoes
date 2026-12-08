@@ -27,3 +27,10 @@ Pipeline ETL em Python que extrai dados de comissões do SQL Server, trata e exp
 2. `pip install -r requirements.txt`
 3. Criar um `.env` com as credenciais do banco
 4. `python extrair.py`
+
+
+## Análise
+
+Além do ETL, o projeto gera um resumo por operador (total, média e quantidade de comissões) e um gráfico:
+
+![Gráfico de comissões](grafico_comissoes.png)
